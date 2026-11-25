@@ -193,7 +193,11 @@
 🌍 𝕆𝕡𝕖𝕟 𝕊𝕠𝕦𝕣𝕔𝕖:
 * <a href = "https://github.com/mlflow/mlflow">MLflow</a>: fixed dead links in the LlamaIndex, OpenAI, Goose and Koog docs (<a href = "https://github.com/mlflow/mlflow/pull/27376">#27376</a>, <a href = "https://github.com/mlflow/mlflow/pull/27430">#27430</a>);
 * <a href = "https://github.com/dmlc/xgboost">XGBoost</a>: fixed dead links in the ranking and Dask-CUDA docs (<a href = "https://github.com/dmlc/xgboost/pull/12781">#12781</a>);
-* <a href = "https://github.com/deepset-ai/haystack">Haystack</a>: fixed dead Chroma links in the document store docs (<a href = "https://github.com/deepset-ai/haystack/pull/13514">#13514</a>).
+* <a href = "https://github.com/deepset-ai/haystack">Haystack</a>: fixed dead Chroma and Mistral links in the docs (<a href = "https://github.com/deepset-ai/haystack/pull/13514">#13514</a>, <a href = "https://github.com/deepset-ai/haystack/pull/13808">#13808</a>);
+* <a href = "https://github.com/huggingface/trl">TRL</a>: fixed dead links in the docs (<a href = "https://github.com/huggingface/trl/pull/8459">#8459</a>);
+* <a href = "https://github.com/kedro-org/kedro">Kedro</a>: fixed the Kedro-Viz banner link in the README (<a href = "https://github.com/kedro-org/kedro/pull/5864">#5864</a>);
+* <a href = "https://github.com/kedro-org/kedro-viz">Kedro-Viz</a>: fixed dead documentation links in 7 files (<a href = "https://github.com/kedro-org/kedro-viz/pull/2834">#2834</a>);
+* <a href = "https://github.com/optuna/optuna-dashboard">Optuna Dashboard</a>: fixed dead links to the Optuna artifacts API reference (<a href = "https://github.com/optuna/optuna-dashboard/pull/1375">#1375</a>).
 
 <!-- GitHub activity heading: typing line -->
 <div align = "center">
