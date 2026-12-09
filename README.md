@@ -197,7 +197,10 @@
 * <a href = "https://github.com/huggingface/trl">TRL</a>: fixed dead links in the docs (<a href = "https://github.com/huggingface/trl/pull/8459">#8459</a>);
 * <a href = "https://github.com/kedro-org/kedro">Kedro</a>: fixed the Kedro-Viz banner link in the README (<a href = "https://github.com/kedro-org/kedro/pull/5864">#5864</a>);
 * <a href = "https://github.com/kedro-org/kedro-viz">Kedro-Viz</a>: fixed dead documentation links in 7 files (<a href = "https://github.com/kedro-org/kedro-viz/pull/2834">#2834</a>);
-* <a href = "https://github.com/optuna/optuna-dashboard">Optuna Dashboard</a>: fixed dead links to the Optuna artifacts API reference (<a href = "https://github.com/optuna/optuna-dashboard/pull/1375">#1375</a>).
+* <a href = "https://github.com/optuna/optuna-dashboard">Optuna Dashboard</a>: fixed dead links to the Optuna artifacts API reference (<a href = "https://github.com/optuna/optuna-dashboard/pull/1375">#1375</a>);
+* <a href = "https://github.com/lancedb/lancedb">LanceDB</a>: fixed dead links to the Lance catalog specs in the code comments (<a href = "https://github.com/lancedb/lancedb/pull/5208">#5208</a>);
+* <a href = "https://github.com/huggingface/sentence-transformers">Sentence Transformers</a>: fixed a dead link in the publications list (<a href = "https://github.com/huggingface/sentence-transformers/pull/4506">#4506</a>);
+* <a href = "https://github.com/shap/shap">SHAP</a>: fixed dead links in two example notebooks (<a href = "https://github.com/shap/shap/pull/5360">#5360</a>).
 
 <!-- GitHub activity heading: typing line -->
 <div align = "center">
